@@ -1,0 +1,36 @@
+<section class="  d-flex justify-content-center align-items-center flex-column">
+<h1 class="text-uppercase">portfolio component</h1>
+ <div class="start d-flex justify-content-center align-items-center flex-wrap my-3 ">
+    <div class="line"></div>
+    <i class="fa-solid fa-star mx-2 "></i>
+
+    <div class="line"></div>
+</div>
+<div class="container">
+    <div class="row">
+      @for (src of Portfoliosrc; track $index) {
+        <div class="col-lg-4 col">
+        <figure class="position-relative overflow-hidden">
+            <img [src]="src" class="w-100 rounded-3" alt="">
+            <figcaption
+            (click)="flag = false;modelImg = src"
+            class=" cap rounded-3 position-absolute top-0 start-0 d-flex justify-content-center align-items-center w-100 h-100 text-white">
+                <i class="fa-solid fa-plus fa-6x"></i>
+            </figcaption>
+        </figure>
+        </div>
+      }
+       
+    </div>
+</div>
+<div
+(click)="hideModel($event.target,img)"
+[class.d-none]="flag"
+
+class="model position-fixed w-100 h-100 top-0 start-0 d-flex justify-content-center align-items-center bg-primary bg-opacity-25">
+<img #img [src]="modelImg" width="650" class="rounded-3" alt="">
+
+
+
+</div>
+</section>

@@ -1,0 +1,21 @@
+.navbar{
+    background-color:#2C3E50;
+    padding: 30px;
+    color: white !important;
+    font-weight: 500;
+}
+.navbar-brand{
+    font-size: 25px;
+    font-weight: bold;
+}
+/* .active{
+background-color: #1ABC9C !important;
+padding: 10px 10px !important;
+border-radius: 5px !important;
+
+width:fit-content !important;
+margin:0 -10px !important;
+} */
+nav{
+    transition: all 0.3s ease-in-out;
+}

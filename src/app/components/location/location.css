@@ -1,0 +1,11 @@
+.location{
+    background-color: #2C3E50;
+    color: white;
+}
+.location ul li{
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: white 1px solid;
+    margin-inline:5px ;
+}

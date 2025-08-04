@@ -1,0 +1,24 @@
+.line{
+    height: 4px;
+    width: 90px;
+        background-color: #2D3F4F;
+
+    /* background-color: #f7fcfb; */
+}
+.start i{
+    color: #2D3F4F;
+}
+.cap{
+    background-color: #767a7e;
+}
+figcaption{
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+    cursor: pointer;
+}
+figure:hover figcaption{
+    opacity: 1;
+}
+img{
+    z-index: 999;
+}

@@ -1,0 +1,20 @@
+.line{
+    height: 4px;
+    width: 90px;
+        background-color: #2D3F4F;
+
+    /* background-color: #f7fcfb; */
+}
+.start i{
+    color: #2D3F4F;
+}
+.form-control:focus{
+    border-color: rgb(185, 231, 231);
+}
+.top-40{
+    top: 40px;
+}
+.btn{
+    background-color: #1ABC9C;
+    width: 130px;
+}

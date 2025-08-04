@@ -1,0 +1,21 @@
+.home{
+    background-color:#1ABC9C;
+}
+.home img{
+    width: 100%;
+    height: auto;
+    background: cover;
+    background-repeat: no-repeat ;
+    
+}
+.home h1{
+    color: #fff;
+    font-size: 40px;
+    text-align: center;
+    margin-top: 20px;
+}
+.line{
+    height: 4px;
+    width: 90px;
+    background-color: #f7fcfb;
+}
